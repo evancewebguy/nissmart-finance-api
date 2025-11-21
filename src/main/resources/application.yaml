@@ -1,0 +1,17 @@
+server:
+  port: 8888
+
+spring:
+  application:
+    name: nissmart-finance-api
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/nissmart_db
+    username: postgres
+    password: postgres
+    driver-class-name: org.postgresql.Driver
+  jpa:
+    hibernate:
+      ddl-auto: update  # options: create, create-drop, update, validate, none
+    show-sql: true      # optional: log SQL statements
+
